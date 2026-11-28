@@ -1,7 +1,91 @@
 {
-  "updated": "2026-11-27T22:07:58Z",
+  "updated": "2026-11-28T21:04:37Z",
   "failed_feeds": [],
   "items": [
+    {
+      "title": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?",
+      "link": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
+      "source": "CleanTechnica",
+      "date": "2026-11-28T16:00:35Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+      "link": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
+      "source": "Electrek",
+      "date": "2026-11-28T15:41:29Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "First Look: Why the Fanttik X9 Ultra Is Staying in My EV’s Frunk This Winter",
+      "link": "https://cleantechnica.com/2026/11/28/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter/",
+      "source": "CleanTechnica",
+      "date": "2026-11-28T15:37:52Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Europe’s Industrial Future Does Not Depend on Making Every Ton of Hydrogen",
+      "link": "https://cleantechnica.com/2026/11/28/europe-industrial-inputs-hydrogen-strategy/",
+      "source": "CleanTechnica",
+      "date": "2026-11-28T15:28:07Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
+      "link": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/",
+      "source": "Electrek",
+      "date": "2026-11-28T14:00:13Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "8 years after a deadly wildfire, young families are returning to this California school district",
+      "link": "https://grist.org/wildfires/8-years-after-a-deadly-wildfire-young-families-are-returning-to-this-california-school-district/",
+      "source": "Grist",
+      "date": "2026-11-28T14:00:00Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Harbinger scores $340M in latest funding rounds [update]",
+      "link": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
+      "source": "Electrek",
+      "date": "2026-11-28T13:40:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+      "link": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
+      "source": "Electrek",
+      "date": "2026-11-28T12:58:18Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
+      "link": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/",
+      "source": "Inside Climate News",
+      "date": "2026-11-28T10:00:00Z",
+      "tag": "Other"
+    },
+    {
+      "title": "The Climate Hero Hiding Beneath the Ocean’s Surface",
+      "link": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/",
+      "source": "Inside Climate News",
+      "date": "2026-11-28T09:55:00Z",
+      "tag": "Water"
+    },
+    {
+      "title": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
+      "link": "https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend/",
+      "source": "Electrek",
+      "date": "2026-11-28T00:20:41Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter",
+      "link": "https://cleantechnica.com/2026/11/27/why-european-households-are-rushing-to-buy-solar-panels-ahead-of-a-dark-cold-winter/",
+      "source": "CleanTechnica",
+      "date": "2026-11-27T22:35:21Z",
+      "tag": "Energy"
+    },
     {
       "title": "Monta Joins ChargeHub’s Passport Hub, North America’s Leading EV Roaming Platform",
       "link": "https://cleantechnica.com/2026/11/27/monta-joins-chargehubs-passport-hub-north-americas-leading-ev-roaming-platform/",
@@ -336,90 +420,6 @@
       "link": "https://electrek.co/2026/11/25/chargepoint-and-pistenbully-have-a-charging-plan-for-ski-resorts/",
       "source": "Electrek",
       "date": "2026-11-25T22:25:23Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "What the Permitting Bill Says About Data Centers",
-      "link": "https://heatmap.news/politics/baaja-data-centers",
-      "source": "Heatmap",
-      "date": "2026-11-25T21:42:34Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Kia, Lucid, and Volkswagen are slashing EV prices by $10,000+ for Black Friday",
-      "link": "https://electrek.co/2026/11/25/kia-lucid-vw-slash-ev-prices-by-10000-black-friday/",
-      "source": "Electrek",
-      "date": "2026-11-25T21:31:38Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "After Detonating Five Tons of Lead Explosives in Iowa, Army Says Health Risks Are ‘Close to Zero’",
-      "link": "https://insideclimatenews.org/news/25112026/iowa-lead-explosives-health-risks-close-to-zero/",
-      "source": "Inside Climate News",
-      "date": "2026-11-25T21:24:20Z",
-      "tag": "Other"
-    },
-    {
-      "title": "Tesla quietly sets up a company at German machine maker EMAG’s HQ",
-      "link": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
-      "source": "Electrek",
-      "date": "2026-11-25T21:00:40Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Joint Letter on the Revision of the CO₂ Emission Standards for Cars & Vans",
-      "link": "https://cleantechnica.com/2026/11/25/joint-letter-on-the-revision-of-the-co%e2%82%82-emission-standards-for-cars-vans/",
-      "source": "CleanTechnica",
-      "date": "2026-11-25T20:11:12Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Toyota is about to unveil its first extended-range EV, and it looks like the Highlander",
-      "link": "https://electrek.co/2026/11/25/toyota-reveal-first-erev-looks-like-highlander/",
-      "source": "Electrek",
-      "date": "2026-11-25T20:07:07Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "King tides bring record coastal flooding to California",
-      "link": "https://yaleclimateconnections.org/2026/11/king-tides-bring-record-coastal-flooding-to-california/",
-      "source": "Yale Climate Connections",
-      "date": "2026-11-25T19:51:10Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Worx 40V 20-inch cordless snow blower + 2x batteries $350 low, Anker SOLIX E10 system exclusive new lows from $3,609, more",
-      "link": "https://electrek.co/2026/11/25/worx-40v-20-inch-cordless-snow-blower-anker-solix-e10-system-more/",
-      "source": "Electrek",
-      "date": "2026-11-25T19:00:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Hyundai IONIQ 3 Crowned Small Car of the Year at the TopGear.com Awards 2027",
-      "link": "https://cleantechnica.com/2026/11/25/hyundai-ioniq-3-crowned-small-car-of-the-year-at-the-topgear-com-awards-2027/",
-      "source": "CleanTechnica",
-      "date": "2026-11-25T18:48:18Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Hyundai IONIQ 3 spotted on US roads: Is the affordable EV coming to the US? [update]",
-      "link": "https://electrek.co/2026/11/25/hyundai-ioniq-3-spotted-us-affordable-ev-update/",
-      "source": "Electrek",
-      "date": "2026-11-25T18:31:28Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Michigan just hit pause on a plan to update the controversial Line 5 oil pipeline",
-      "link": "https://grist.org/energy/michigan-line-5-permit-pause-straits-of-mackinac-oil-pipeline/",
-      "source": "Grist",
-      "date": "2026-11-25T17:52:27Z",
-      "tag": "Other"
-    },
-    {
-      "title": "The Suzuki Ignis is back, and this time it will be a low-cost EV sold globally [Images]",
-      "link": "https://electrek.co/2026/11/25/suzuki-revives-ignis-low-cost-global-ev-images/",
-      "source": "Electrek",
-      "date": "2026-11-25T17:46:20Z",
       "tag": "Transport"
     }
   ]
