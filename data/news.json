@@ -1,7 +1,98 @@
 {
-  "updated": "2026-11-28T21:04:37Z",
+  "updated": "2026-11-29T21:22:22Z",
   "failed_feeds": [],
   "items": [
+    {
+      "title": "Tesla Self-Driving Visualization Now GTA 6 Live",
+      "link": "https://cleantechnica.com/2026/11/29/tesla-self-driving-visualization-now-gta-6-live/",
+      "source": "CleanTechnica",
+      "date": "2026-11-29T19:13:42Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+      "link": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/",
+      "source": "Electrek",
+      "date": "2026-11-29T18:25:14Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "source": "TechCrunch Climate",
+      "date": "2026-11-29T17:35:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "EU’s Tesla Self-Driving Vote Postponed",
+      "link": "https://cleantechnica.com/2026/11/29/eus-tesla-self-driving-vote-postponed/",
+      "source": "CleanTechnica",
+      "date": "2026-11-29T17:00:41Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Moon mission: SANY the latest equipment brand to announce lunar ambitions",
+      "link": "https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions/",
+      "source": "Electrek",
+      "date": "2026-11-29T16:57:03Z",
+      "tag": "Materials"
+    },
+    {
+      "title": "First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?",
+      "link": "https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/",
+      "source": "CleanTechnica",
+      "date": "2026-11-29T16:22:20Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+      "link": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/",
+      "source": "Electrek",
+      "date": "2026-11-29T15:28:49Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk.",
+      "link": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk/",
+      "source": "CleanTechnica",
+      "date": "2026-11-29T14:58:06Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "How the bipartisan permitting bill could drive up natural gas exports",
+      "link": "https://grist.org/energy/how-the-bipartisan-permitting-bill-could-drive-up-natural-gas-exports/",
+      "source": "Grist",
+      "date": "2026-11-29T14:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "What’s Bringing Tropical Sea Turtle Nests North?",
+      "link": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
+      "source": "Inside Climate News",
+      "date": "2026-11-29T10:00:00Z",
+      "tag": "Water"
+    },
+    {
+      "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+      "link": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
+      "source": "Electrek",
+      "date": "2026-11-29T07:00:16Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Gas Cars Suck. People Just Don’t Realize It Yet.",
+      "link": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet/",
+      "source": "CleanTechnica",
+      "date": "2026-11-29T04:50:09Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "BYD’s Sales Abroad Up 103% in October",
+      "link": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
+      "source": "CleanTechnica",
+      "date": "2026-11-29T01:57:40Z",
+      "tag": "Transport"
+    },
     {
       "title": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?",
       "link": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
@@ -157,7 +248,7 @@
       "tag": "Other"
     },
     {
-      "title": "Musk Space Based Data Center Idea Is A Betrayal Of Humanity",
+      "title": "Musk’s Space-Based Data Center Idea Is A Betrayal Of Humanity",
       "link": "https://cleantechnica.com/2026/11/27/musk-space-based-data-center-idea-is-a-betrayal-of-humanity/",
       "source": "CleanTechnica",
       "date": "2026-11-27T18:23:29Z",
@@ -330,97 +421,6 @@
       "source": "CleanTechnica",
       "date": "2026-11-26T16:55:51Z",
       "tag": "Materials"
-    },
-    {
-      "title": "Plug-in Solar UL Certification for US Safety Regs — What UL 3700 Does & Doesn’t Say",
-      "link": "https://cleantechnica.com/2026/11/26/plug-in-solar-ul-certification-for-us-safety-regs-what-ul-3700-does-doesnt-say/",
-      "source": "CleanTechnica",
-      "date": "2026-11-26T14:49:46Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
-      "link": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/",
-      "source": "Electrek",
-      "date": "2026-11-26T14:36:17Z",
-      "tag": "Other"
-    },
-    {
-      "title": "These are the e-bike sales you should really care about this Black Friday",
-      "link": "https://electrek.co/2026/11/26/these-are-the-e-bike-sales-you-should-really-care-about-this-black-friday/",
-      "source": "Electrek",
-      "date": "2026-11-26T13:31:29Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "A retired cranberry bog is helping Nantucket fight flooding",
-      "link": "https://yaleclimateconnections.org/2026/11/a-retired-cranberry-bog-is-helping-nantucket-fight-flooding/",
-      "source": "Yale Climate Connections",
-      "date": "2026-11-26T11:59:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "If I could only use one bike lock, it’d be this: FoldyLock Elite 110 review",
-      "link": "https://electrek.co/2026/11/26/if-i-could-only-use-one-bike-lock-itd-be-this-foldylock-elite-110-review/",
-      "source": "Electrek",
-      "date": "2026-11-26T10:22:56Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Concrete Flood Walls and an Elevated East River Park Now Protect a Swath of Lower Manhattan",
-      "link": "https://insideclimatenews.org/news/26112026/manhattan-east-river-park-flood-resiliency/",
-      "source": "Inside Climate News",
-      "date": "2026-11-26T10:00:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Hybrids Are a Waypoint, Not the Destination",
-      "link": "https://cleantechnica.com/2026/11/25/hybrids-are-a-waypoint-not-the-destination/",
-      "source": "CleanTechnica",
-      "date": "2026-11-26T00:41:15Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "DTE Energy Advances New Michigan Solar Projects to Create Jobs & Save Customers Money on Fuel Costs",
-      "link": "https://cleantechnica.com/2026/11/25/dte-energy-advances-new-michigan-solar-projects-to-create-jobs-save-customers-money-on-fuel-costs/",
-      "source": "CleanTechnica",
-      "date": "2026-11-26T00:03:28Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Europe’s Solar Problem Is No Longer Solar",
-      "link": "https://cleantechnica.com/2026/11/25/europes-solar-problem-is-no-longer-solar/",
-      "source": "CleanTechnica",
-      "date": "2026-11-25T23:51:55Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "SC Solar Showcases at RE+ 2026 Garner Global Attention",
-      "link": "https://cleantechnica.com/2026/11/25/sc-solar-showcases-at-re-2026-garner-global-attention/",
-      "source": "CleanTechnica",
-      "date": "2026-11-25T23:20:05Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "The Mayor of the East Midlands is Backing a £47.55 Million Investment to Bring 189 Battery-Electric Buses",
-      "link": "https://cleantechnica.com/2026/11/25/the-mayor-of-the-east-midlands-is-backing-a-47-55-million-investment-to-bring-189-battery-electric-buses/",
-      "source": "CleanTechnica",
-      "date": "2026-11-25T22:59:52Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "New Trump Tariffs — Nice",
-      "link": "https://cleantechnica.com/2026/11/25/new-trump-tariffs-nice/",
-      "source": "CleanTechnica",
-      "date": "2026-11-25T22:27:02Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "ChargePoint and PistenBully have a charging plan for ski resorts",
-      "link": "https://electrek.co/2026/11/25/chargepoint-and-pistenbully-have-a-charging-plan-for-ski-resorts/",
-      "source": "Electrek",
-      "date": "2026-11-25T22:25:23Z",
-      "tag": "Transport"
     }
   ]
 }
