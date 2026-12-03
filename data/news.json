@@ -1,7 +1,350 @@
 {
-  "updated": "2026-12-02T11:52:44Z",
+  "updated": "2026-12-03T15:57:30Z",
   "failed_feeds": [],
   "items": [
+    {
+      "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+      "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+      "source": "Electrek",
+      "date": "2026-12-03T15:44:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Warren Buffett believed in climate change — and profited from its causes",
+      "link": "https://grist.org/business/warren-buffett-climate-legacy-coal-renewables-insurance/",
+      "source": "Grist",
+      "date": "2026-12-03T15:38:25Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries",
+      "link": "https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T14:49:53Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+      "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+      "source": "Electrek",
+      "date": "2026-12-03T14:35:49Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+      "link": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+      "source": "Electrek",
+      "date": "2026-12-03T14:25:45Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Could Hot Bricks Make Data Centers Cleaner?",
+      "link": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/",
+      "source": "Inside Climate News",
+      "date": "2026-12-03T14:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+      "link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+      "source": "TechCrunch Climate",
+      "date": "2026-12-03T13:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "This utility will pay GM EV drivers to let it schedule their charging",
+      "link": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
+      "source": "Electrek",
+      "date": "2026-12-03T12:00:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Warm winters prompt Nebraska park to switch to synthetic ice skating rink",
+      "link": "https://yaleclimateconnections.org/2026/12/warm-winters-prompt-nebraska-park-to-switch-to-synthetic-ice-skating-rink/",
+      "source": "Yale Climate Connections",
+      "date": "2026-12-03T11:59:00Z",
+      "tag": "Materials"
+    },
+    {
+      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+      "link": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+      "source": "TechCrunch Climate",
+      "date": "2026-12-03T11:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "A $485 Million Gas Deal Could Lock Utah Into Fossil Fuels for Decades",
+      "link": "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/",
+      "source": "Inside Climate News",
+      "date": "2026-12-03T10:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "How the courts could still sink Trump’s deep-sea mining plans",
+      "link": "https://grist.org/oceans/courts-trump-deep-sea-mining-plans-minerals/",
+      "source": "Grist",
+      "date": "2026-12-03T09:45:00Z",
+      "tag": "Materials"
+    },
+    {
+      "title": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+      "link": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
+      "source": "Electrek",
+      "date": "2026-12-03T09:44:56Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Heated rivalry: Climate change could produce a surplus of male alligators",
+      "link": "https://grist.org/science/heated-rivalry-climate-change-could-produce-a-surplus-of-male-alligators/",
+      "source": "Grist",
+      "date": "2026-12-03T09:30:00Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Washington will push homeowners to install heat pumps when ACs break",
+      "link": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
+      "source": "Canary Media",
+      "date": "2026-12-03T09:00:00Z",
+      "tag": "Buildings"
+    },
+    {
+      "title": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery",
+      "link": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T04:35:05Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "2026 Ride Rewind: Look Back on Your Year with Waymo",
+      "link": "https://cleantechnica.com/2026/12/02/2026-ride-rewind-look-back-on-your-year-with-waymo/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T04:19:13Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Diesel No Longer Part of Trucking Future, Say Investors",
+      "link": "https://cleantechnica.com/2026/12/02/diesel-no-longer-part-of-trucking-future-say-investors/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T03:18:23Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Misconceptions About Freight Transport Growth",
+      "link": "https://cleantechnica.com/2026/12/02/misconceptions-about-freight-transport-growth/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T02:59:26Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Forget Antalya: London Is Where The EU Really Has To Stand Its Ground",
+      "link": "https://cleantechnica.com/2026/12/02/forget-antalya-london-is-where-the-eu-really-has-to-stand-its-ground/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T02:42:38Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "The VEEF Loophole: A Fake Clean Car",
+      "link": "https://cleantechnica.com/2026/12/02/the-veef-loophole-a-fake-clean-car/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T01:32:22Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Hot Water, Done Right: Meet the 2026 Excellence in Advanced Water Heating Award Winners",
+      "link": "https://cleantechnica.com/2026/12/02/hot-water-done-right-meet-the-2026-excellence-in-advanced-water-heating-award-winners/",
+      "source": "CleanTechnica",
+      "date": "2026-12-03T01:18:25Z",
+      "tag": "Buildings"
+    },
+    {
+      "title": "What Martin Heinrich Learned From the Permitting Reform Saga",
+      "link": "https://heatmap.news/daily/heinrich-permitting-reform",
+      "source": "Heatmap",
+      "date": "2026-12-03T00:56:38Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "New York Lawmakers Say the State’s Data Center Moratorium Doesn’t Go Far Enough",
+      "link": "https://insideclimatenews.org/news/02122026/new-york-data-center-moratorium-legislation/",
+      "source": "Inside Climate News",
+      "date": "2026-12-03T00:18:27Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Iowa Detonation Produced No Offsite Lead Contamination, Independent Researchers Say",
+      "link": "https://insideclimatenews.org/news/02122026/no-lead-contamination-after-iowa-detonation/",
+      "source": "Inside Climate News",
+      "date": "2026-12-03T00:09:51Z",
+      "tag": "Other"
+    },
+    {
+      "title": "In rare reversal, Idaho county overturns ban on clean energy",
+      "link": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
+      "source": "Canary Media",
+      "date": "2026-12-02T22:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "The Permitting Bill Contains a Little Treat for Uranium Enrichers",
+      "link": "https://heatmap.news/energy/baaja-uranium-enrichment",
+      "source": "Heatmap",
+      "date": "2026-12-02T21:30:55Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Transmission lines are the big winner of new permitting reform bill",
+      "link": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+      "source": "Canary Media",
+      "date": "2026-12-02T21:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Another Volkswagen Group EV is on its way out in the US",
+      "link": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
+      "source": "Electrek",
+      "date": "2026-12-02T20:51:07Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "The World Is on Track to Pass 2 Degrees of Warming by 2050",
+      "link": "https://heatmap.news/climate/2c-el-nino",
+      "source": "Heatmap",
+      "date": "2026-12-02T20:50:22Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+      "link": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+      "source": "Electrek",
+      "date": "2026-12-02T20:11:09Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more",
+      "link": "https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/",
+      "source": "Electrek",
+      "date": "2026-12-02T19:00:00Z",
+      "tag": "Buildings"
+    },
+    {
+      "title": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say",
+      "link": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
+      "source": "Electrek",
+      "date": "2026-12-02T18:48:38Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Congress passes energy permitting reform and it’s (probably?) a good thing",
+      "link": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
+      "source": "Electrek",
+      "date": "2026-12-02T18:35:49Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
+      "link": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
+      "source": "Electrek",
+      "date": "2026-12-02T17:15:35Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "How renewables can work together for cheaper power",
+      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-02T17:01:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "BEV Sales In EU Eclipse Gasmobiles, Though Hybrids Hold Firm",
+      "link": "https://cleantechnica.com/2026/12/02/bev-sales-eu-beat-petrol-hybrids-us-lags/",
+      "source": "CleanTechnica",
+      "date": "2026-12-02T17:00:32Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "VinFast Will Build a Factory in the Philippines",
+      "link": "https://cleantechnica.com/2026/12/02/vinfast-will-build-a-factory-in-the-philippines/",
+      "source": "CleanTechnica",
+      "date": "2026-12-02T15:30:31Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
+      "link": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
+      "source": "Electrek",
+      "date": "2026-12-02T15:25:24Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
+      "link": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
+      "source": "Electrek",
+      "date": "2026-12-02T14:59:13Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo",
+      "link": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/",
+      "source": "Electrek",
+      "date": "2026-12-02T14:17:49Z",
+      "tag": "Other"
+    },
+    {
+      "title": "A Busier Electric Barge Can Displace 2.8 Times the Diesel for €200,000 More",
+      "link": "https://cleantechnica.com/2026/12/02/a-busier-electric-barge-can-displace-2-8-times-the-diesel-for-e200000-more/",
+      "source": "CleanTechnica",
+      "date": "2026-12-02T14:03:58Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Is Grand Theft Auto’s Florida Accurate?",
+      "link": "https://insideclimatenews.org/news/02122026/is-grand-theft-autos-florida-accurate/",
+      "source": "Inside Climate News",
+      "date": "2026-12-02T13:30:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Chery’s iCAUR Launched in the Philippines",
+      "link": "https://cleantechnica.com/2026/12/02/cherys-icaur-launched-in-the-philippines/",
+      "source": "CleanTechnica",
+      "date": "2026-12-02T13:29:19Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Op-Ed: Chery’s Milbrook Endeavor Is a Step in the Right Direction",
+      "link": "https://cleantechnica.com/2026/12/02/op-ed-cherys-milbrook-endeavor-is-a-step-in-the-right-direction/",
+      "source": "CleanTechnica",
+      "date": "2026-12-02T13:10:17Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Mantel Captures Its First CO2 at a Québec Paper Mill",
+      "link": "https://heatmap.news/climate-tech/mantel-carbon-capture",
+      "source": "Heatmap",
+      "date": "2026-12-02T13:00:02Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "This US startup is testing its novel carbon-capture system in Canada",
+      "link": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
+      "source": "Canary Media",
+      "date": "2026-12-02T13:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Congress Passes Permitting Reform",
+      "link": "https://heatmap.news/am/baaja-passes",
+      "source": "Heatmap",
+      "date": "2026-12-02T12:29:20Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "New online tool tracks rising electricity prices across the U.S.",
+      "link": "https://yaleclimateconnections.org/2026/12/new-online-tool-tracks-rising-electricity-prices-across-the-u-s/",
+      "source": "Yale Climate Connections",
+      "date": "2026-12-02T11:59:00Z",
+      "tag": "Energy"
+    },
     {
       "title": "West Point Professor Says Academy Fired Him for Wanting to Teach the Truth About Climate Change",
       "link": "https://insideclimatenews.org/news/02122026/west-point-military-academy-professor-lawsuit/",
@@ -77,349 +420,6 @@
       "link": "https://cleantechnica.com/2026/12/01/trump-administration-illegally-extends-operations-of-another-costly-coal-plant/",
       "source": "CleanTechnica",
       "date": "2026-12-02T01:15:27Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Coming to America: Janus battery-swap electric semi gets to work in the US",
-      "link": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/",
-      "source": "Electrek",
-      "date": "2026-12-02T00:30:19Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Australia, Get Ready — Charge Your Cars!",
-      "link": "https://cleantechnica.com/2026/12/01/australia-get-ready-charge-your-cars/",
-      "source": "CleanTechnica",
-      "date": "2026-12-02T00:27:23Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Congress passed a bill that speeds up clean energy. Environmentalists hate it.",
-      "link": "https://grist.org/energy/congress-passed-a-bill-that-speeds-up-clean-energy-environmentalists-hate-it/",
-      "source": "Grist",
-      "date": "2026-12-02T00:15:27Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Permitting Bill Clears Congress Amid Deep Divisions",
-      "link": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
-      "source": "Inside Climate News",
-      "date": "2026-12-01T23:43:12Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Major energy permitting reform bill clears Congress",
-      "link": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
-      "source": "Canary Media",
-      "date": "2026-12-01T23:20:00Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "The Big Bipartisan Permitting Reform Bill Is Headed to Trump’s Desk",
-      "link": "https://heatmap.news/politics/baaja-passes-house",
-      "source": "Heatmap",
-      "date": "2026-12-01T23:00:27Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-      "source": "TechCrunch Climate",
-      "date": "2026-12-01T23:00:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-      "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-      "source": "Electrek",
-      "date": "2026-12-01T22:21:17Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
-      "link": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
-      "source": "Electrek",
-      "date": "2026-12-01T20:38:45Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch Climate",
-      "date": "2026-12-01T20:16:23Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "EcoFlow launches RIVER 260 + 520 Gen4 power stations at up to $260 off, Greenworks snow shovels and blowers from $178, more",
-      "link": "https://electrek.co/2026/12/01/ecoflow-river-260-river-520-gen4-power-stations-greenworks-snow-shovel-blowers-more/",
-      "source": "Electrek",
-      "date": "2026-12-01T19:00:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "BMW begins delivering its new i3, promising ultra-long range and next-gen EV tech",
-      "link": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/",
-      "source": "Electrek",
-      "date": "2026-12-01T18:20:44Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?",
-      "link": "https://cleantechnica.com/2026/12/01/ai-is-upending-mathematics-and-physics-what-could-possibly-go-wrong/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T18:12:54Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "This could be the wettest day in modern L.A. history",
-      "link": "https://yaleclimateconnections.org/2026/12/this-could-be-the-wettest-day-in-modern-la-history/",
-      "source": "Yale Climate Connections",
-      "date": "2026-12-01T18:10:27Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Kia notches its seventh straight month of US sales growth, thanks to electrified models",
-      "link": "https://electrek.co/2026/12/01/kia-notches-seventh-straight-month-us-sales-growth-electrified-models/",
-      "source": "Electrek",
-      "date": "2026-12-01T16:43:55Z",
-      "tag": "Other"
-    },
-    {
-      "title": "mibot Hits Manufacturing Roadblock as KG Motors Rethinks Production Strategy",
-      "link": "https://cleantechnica.com/2026/12/01/mibot-hits-manufacturing-roadblock-as-kg-motors-rethinks-production-strategy/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T15:48:20Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "China’s New Electric Airliner Could Serve the Places High-Speed Rail Misses",
-      "link": "https://cleantechnica.com/2026/12/01/chinas-new-electric-airliner-could-serve-the-places-high-speed-rail-misses/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T15:40:44Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Chinese Truckmakers Challenge Europe on Home Turf with Zero-Emission Haulers",
-      "link": "https://cleantechnica.com/2026/12/01/chinese-truckmakers-challenge-europe-on-home-turf-with-zero-emission-haulers/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T15:31:52Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "VinFast buys ex-Mercedes, Nissan Plant in Mexico",
-      "link": "https://cleantechnica.com/2026/12/01/vinfast-buys-ex-mercedes-nissan-plant-in-mexico/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T15:11:48Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Ford scraps the Explorer EV as it ends nearly 100 years of car production in Germany",
-      "link": "https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/",
-      "source": "Electrek",
-      "date": "2026-12-01T15:09:40Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Tesla delivers 4 Semis to RoadEx, an 80-truck LA port drayage fleet",
-      "link": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
-      "source": "Electrek",
-      "date": "2026-12-01T14:26:42Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "The ocean is awash in data. The challenge is seeing what matters.",
-      "link": "https://grist.org/sponsored/the-ocean-is-awash-in-data-the-challenge-is-seeing-what-matters/",
-      "source": "Grist",
-      "date": "2026-12-01T14:08:34Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
-      "link": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
-      "source": "Carbon Brief",
-      "date": "2026-12-01T13:12:09Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Op-Ed: How BYD and Chinese EVs Are Unseating Japan’s Legacy Brands in Southeast Asia",
-      "link": "https://cleantechnica.com/2026/12/01/op-ed-how-byd-and-chinese-evs-are-unseating-japans-legacy-brands-in-southeast-asia/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T12:58:01Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Foreign Brands Balance Traditional ICE Strength With EV Future At Auto Guangzhou",
-      "link": "https://cleantechnica.com/2026/12/01/foreign-brands-balance-traditional-ice-strength-with-ev-future-at-auto-guangzhou/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T12:55:20Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "The House Is Set to Vote on Permitting Reform",
-      "link": "https://heatmap.news/am/house-baaja-vote",
-      "source": "Heatmap",
-      "date": "2026-12-01T12:47:24Z",
-      "tag": "Buildings"
-    },
-    {
-      "title": "Op-Ed: How the US DOE is Laying the Groundwork for Southeast Asia’s Massive Undersea Grid",
-      "link": "https://cleantechnica.com/2026/12/01/op-ed-how-the-us-doe-is-laying-the-groundwork-for-southeast-asias-massive-undersea-grid/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T12:28:10Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "VinFast Brings Second Generation VF 8 to the Philippines",
-      "link": "https://cleantechnica.com/2026/12/01/vinfast-brings-second-generation-vf-8-to-the-philippines/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T12:12:44Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Pinturas oníricas capturan el dolor de un mundo que se calienta",
-      "link": "https://yaleclimateconnections.org/2026/12/pinturas-oniricas-capturan-el-dolor-de-un-mundo-que-se-calienta/",
-      "source": "Yale Climate Connections",
-      "date": "2026-12-01T12:00:00Z",
-      "tag": "Other"
-    },
-    {
-      "title": "Last summer’s wildfires dealt a major financial blow to Minnesota businesses",
-      "link": "https://yaleclimateconnections.org/2026/12/last-summers-wildfires-dealt-a-major-financial-blow-to-minnesota-businesses/",
-      "source": "Yale Climate Connections",
-      "date": "2026-12-01T11:59:00Z",
-      "tag": "Other"
-    },
-    {
-      "title": "A Dam Outside Birmingham Could Collapse, Experts Have Said. Hundreds of People Are at Risk.",
-      "link": "https://insideclimatenews.org/news/01122026/alabama-lake-purdy-dam-failure-risk/",
-      "source": "Inside Climate News",
-      "date": "2026-12-01T10:00:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "EPA Won’t Tell North Carolina What It Knows About a Chemical Polluting Drinking Water in the State",
-      "link": "https://insideclimatenews.org/news/01122026/epa-north-carolina-drinking-water-pollution-forever-chemicals/",
-      "source": "Inside Climate News",
-      "date": "2026-12-01T09:55:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "A Lack of Data on Rusting Rivers Means We Don’t Know the Risk to Fish",
-      "link": "https://insideclimatenews.org/news/01122026/alaska-rivers-climate-threats/",
-      "source": "Inside Climate News",
-      "date": "2026-12-01T09:50:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Switching to heat pumps could save Southern US households $252 a year",
-      "link": "https://grist.org/energy/switching-to-heat-pumps-could-save-southern-u-s-households-252-a-year/",
-      "source": "Grist",
-      "date": "2026-12-01T09:45:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Mother Nature shaped the Georgia coast. Its future is up to humans.",
-      "link": "https://grist.org/oceans/mother-nature-shaped-the-georgia-coast-its-future-is-up-to-humans/",
-      "source": "Grist",
-      "date": "2026-12-01T09:30:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Illinois launches $104M initiative to decarbonize river and lake ports",
-      "link": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
-      "source": "Canary Media",
-      "date": "2026-12-01T08:30:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Big-building decarbonization laws are producing results",
-      "link": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
-      "source": "Canary Media",
-      "date": "2026-12-01T08:30:00Z",
-      "tag": "Buildings"
-    },
-    {
-      "title": "First Drive of the Volvo XC60 Long Range Plug-In Hybrid",
-      "link": "https://cleantechnica.com/2026/12/01/first-drive-of-the-volvo-xc60-long-range-plug-in-hybrid/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T05:10:54Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "The Musk Effect: EV Sales Continue To Skew Heavily Male",
-      "link": "https://cleantechnica.com/2026/11/30/ev-sales-women-gender-gap-us-elon-musk/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T03:40:55Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Proposed EU Transshipment Rules Are A Free Pass For Big Shipping Polluters",
-      "link": "https://cleantechnica.com/2026/11/30/proposed-eu-transshipment-rules-are-a-free-pass-for-big-shipping-polluters/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T02:36:54Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "California Capital Meets Aussie Innovation — Janus Update",
-      "link": "https://cleantechnica.com/2026/11/30/california-capital-meets-aussie-innovation-janus-update/",
-      "source": "CleanTechnica",
-      "date": "2026-12-01T01:52:33Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive Week on Record",
-      "link": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/",
-      "source": "Inside Climate News",
-      "date": "2026-11-30T23:40:32Z",
-      "tag": "Other"
-    },
-    {
-      "title": "Commission Undercuts EU Car Talks with Plug-in-Hybrid Greenwashing Loophole",
-      "link": "https://cleantechnica.com/2026/11/30/commission-undercuts-eu-car-talks-with-plug-in-hybrid-greenwashing-loophole/",
-      "source": "CleanTechnica",
-      "date": "2026-11-30T22:54:04Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Sierra Club Responds: Washington Becomes First State to Adopt Air Conditioner-to-Heat Pump Residential Energy Code",
-      "link": "https://cleantechnica.com/2026/11/30/sierra-club-responds-washington-becomes-first-state-to-adopt-air-conditioner-to-heat-pump-residential-energy-code/",
-      "source": "CleanTechnica",
-      "date": "2026-11-30T22:49:41Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Duke Doubles Down on Coal and Wants Hoosiers to Cover the Costs",
-      "link": "https://cleantechnica.com/2026/11/30/duke-doubles-down-on-coal-and-wants-hoosiers-to-cover-the-costs/",
-      "source": "CleanTechnica",
-      "date": "2026-11-30T22:37:17Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
-      "link": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/",
-      "source": "Electrek",
-      "date": "2026-11-30T22:20:26Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]",
-      "link": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/",
-      "source": "Electrek",
-      "date": "2026-11-30T20:53:30Z",
-      "tag": "Other"
-    },
-    {
-      "title": "The arguments for and against BAAJA",
-      "link": "https://yaleclimateconnections.org/2026/11/the-arguments-for-and-against-baaja/",
-      "source": "Yale Climate Connections",
-      "date": "2026-11-30T20:45:38Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
-      "link": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
-      "source": "Electrek",
-      "date": "2026-11-30T20:04:41Z",
       "tag": "Energy"
     }
   ]
