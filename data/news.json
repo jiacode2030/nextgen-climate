@@ -1,7 +1,77 @@
 {
-  "updated": "2026-12-05T21:20:53Z",
+  "updated": "2026-12-06T21:22:20Z",
   "failed_feeds": [],
   "items": [
+    {
+      "title": "Australia Slightly Ahead of Worldwide Rate in EV Adoption",
+      "link": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/",
+      "source": "CleanTechnica",
+      "date": "2026-12-06T20:20:29Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "A Head-to-Head Test of the 4th Generation EcoFlow DELTA 3000 & DELTA 3800",
+      "link": "https://cleantechnica.com/2026/12/06/a-head-to-head-test-of-the-4th-generation-ecoflow-delta-3000-delta-3800/",
+      "source": "CleanTechnica",
+      "date": "2026-12-06T19:27:49Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+      "link": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+      "source": "Electrek",
+      "date": "2026-12-06T17:06:30Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "A Working Hydrogen Station Drew Zero Bids. Germany’s Hydrogen Truck Exit Has a Disposal Problem",
+      "link": "https://cleantechnica.com/2026/12/06/hydrogen-station-zero-bids-germany-disposal/",
+      "source": "CleanTechnica",
+      "date": "2026-12-06T15:05:44Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+      "link": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
+      "source": "Electrek",
+      "date": "2026-12-06T14:56:06Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened.",
+      "link": "https://grist.org/science/100-experts-wargamed-the-collapse-of-a-vital-atlantic-current-this-is-what-happened/",
+      "source": "Grist",
+      "date": "2026-12-06T14:00:00Z",
+      "tag": "Other"
+    },
+    {
+      "title": "The Toxic Toll of Burning Plastic Waste",
+      "link": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
+      "source": "Inside Climate News",
+      "date": "2026-12-06T10:00:00Z",
+      "tag": "Materials"
+    },
+    {
+      "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+      "link": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+      "source": "CleanTechnica",
+      "date": "2026-12-06T03:00:02Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+      "link": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+      "source": "CleanTechnica",
+      "date": "2026-12-06T00:43:16Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+      "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+      "source": "Electrek",
+      "date": "2026-12-05T22:16:15Z",
+      "tag": "Other"
+    },
     {
       "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
       "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
@@ -351,76 +421,6 @@
       "source": "Electrek",
       "date": "2026-12-04T00:41:14Z",
       "tag": "Transport"
-    },
-    {
-      "title": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
-      "link": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
-      "source": "CleanTechnica",
-      "date": "2026-12-04T00:25:27Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
-      "link": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
-      "source": "CleanTechnica",
-      "date": "2026-12-04T00:03:25Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026",
-      "link": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/",
-      "source": "CleanTechnica",
-      "date": "2026-12-03T23:53:22Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Chinese Brands At Auto Guangzhou Compete For The Future",
-      "link": "https://cleantechnica.com/2026/12/03/chinese-brands-at-auto-guangzhou-compete-for-the-future/",
-      "source": "CleanTechnica",
-      "date": "2026-12-03T23:43:44Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
-      "link": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
-      "source": "Electrek",
-      "date": "2026-12-03T23:29:10Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV",
-      "link": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
-      "source": "Electrek",
-      "date": "2026-12-03T22:33:21Z",
-      "tag": "Other"
-    },
-    {
-      "title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
-      "link": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/",
-      "source": "Inside Climate News",
-      "date": "2026-12-03T22:24:57Z",
-      "tag": "Materials"
-    },
-    {
-      "title": "Capital One is offering 25% back on an Electrify America charge",
-      "link": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
-      "source": "Electrek",
-      "date": "2026-12-03T22:22:04Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Why New York State Suddenly Has So Many Solar Restrictions",
-      "link": "https://heatmap.news/plus/the-fight/spotlight/new-york-solar-alexandra-fasulo",
-      "source": "Heatmap",
-      "date": "2026-12-03T22:10:28Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Arizona County Claps Back at Attorney General Over Data Center",
-      "link": "https://heatmap.news/plus/the-fight/hotspots/cochise-arizona-spacex-data-center",
-      "source": "Heatmap",
-      "date": "2026-12-03T22:09:30Z",
-      "tag": "Energy"
     }
   ]
 }
