@@ -1,7 +1,210 @@
 {
-  "updated": "2026-12-16T06:39:45Z",
+  "updated": "2026-12-16T21:50:37Z",
   "failed_feeds": [],
   "items": [
+    {
+      "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
+      "link": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/",
+      "source": "Electrek",
+      "date": "2026-12-16T21:40:25Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "GM and Hyundai end EV partnership before it bears fruit",
+      "link": "https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/",
+      "source": "Electrek",
+      "date": "2026-12-16T20:24:58Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
+      "link": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
+      "source": "Canary Media",
+      "date": "2026-12-16T20:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
+      "link": "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
+      "source": "Canary Media",
+      "date": "2026-12-16T19:51:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Kia’s new EV9 Eclipse adds stealthy styling and premium upgrades",
+      "link": "https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/",
+      "source": "Electrek",
+      "date": "2026-12-16T19:09:17Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Bluetti 2,009Wh Elite 200 Mini power station first discount, Anker SOLIX E10 whole-home backup exclusive Christmas deals, more",
+      "link": "https://electrek.co/2026/12/16/bluetti-2009wh-elite-200-mini-power-station-anker-solix-e10-whole-home-backup-more/",
+      "source": "Electrek",
+      "date": "2026-12-16T19:00:00Z",
+      "tag": "Buildings"
+    },
+    {
+      "title": "Rivian’s Play to Dominate Robocars",
+      "link": "https://heatmap.news/electric-vehicles/rivian-d2-robotaxi",
+      "source": "Heatmap",
+      "date": "2026-12-16T17:37:39Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "BMW can’t build the new iX3 fast enough after a record start",
+      "link": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
+      "source": "Electrek",
+      "date": "2026-12-16T17:29:14Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "source": "TechCrunch Climate",
+      "date": "2026-12-16T17:17:57Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships.",
+      "link": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships/",
+      "source": "CleanTechnica",
+      "date": "2026-12-16T17:07:46Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots)",
+      "link": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
+      "source": "CleanTechnica",
+      "date": "2026-12-16T16:36:19Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Tesla finally has the guts to seek a California driverless testing permit",
+      "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+      "source": "Electrek",
+      "date": "2026-12-16T15:59:07Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV",
+      "link": "https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/",
+      "source": "Electrek",
+      "date": "2026-12-16T15:45:42Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "These are the best e-bike lovers’ stocking stuffers to give this season!",
+      "link": "https://electrek.co/2026/12/16/these-are-the-best-e-bike-lovers-stocking-stuffers-to-give-this-season/",
+      "source": "Electrek",
+      "date": "2026-12-16T15:23:13Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Key Barriers to the Electrification of European Ports & Airports",
+      "link": "https://cleantechnica.com/2026/12/16/key-barriers-to-the-electrification-of-european-ports-airports/",
+      "source": "CleanTechnica",
+      "date": "2026-12-16T14:36:10Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "6 Nuclear Deals in 3 Days",
+      "link": "https://heatmap.news/am/nuclear-deals-deep-sea-mining",
+      "source": "Heatmap",
+      "date": "2026-12-16T13:12:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part",
+      "link": "https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/",
+      "source": "Electrek",
+      "date": "2026-12-16T12:55:18Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "VinEnergo Breaks Ground on 126 MWp Solar Project in the Philippines",
+      "link": "https://cleantechnica.com/2026/12/16/vinenergo-breaks-ground-on-126-mwp-solar-project-in-the-philippines/",
+      "source": "CleanTechnica",
+      "date": "2026-12-16T12:49:54Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Global warming can increase the intensity of snowstorms",
+      "link": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms/",
+      "source": "Yale Climate Connections",
+      "date": "2026-12-16T11:59:00Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+      "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+      "source": "Inside Climate News",
+      "date": "2026-12-16T10:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
+      "link": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+      "source": "Inside Climate News",
+      "date": "2026-12-16T09:55:00Z",
+      "tag": "Water"
+    },
+    {
+      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+      "link": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+      "source": "Inside Climate News",
+      "date": "2026-12-16T09:50:00Z",
+      "tag": "Water"
+    },
+    {
+      "title": "After 60 years of flooding, New York City is finally trying to fix ‘The Hole’",
+      "link": "https://grist.org/extreme-weather/10-feet-below-grade/",
+      "source": "Grist",
+      "date": "2026-12-16T09:45:00Z",
+      "tag": "Water"
+    },
+    {
+      "title": "As Yukon salmon decline, mercury risks rise for Alaska Native communities",
+      "link": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities/",
+      "source": "Grist",
+      "date": "2026-12-16T09:15:00Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Can small modular reactors overcome setbacks and revive nuclear power?",
+      "link": "https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
+      "source": "Canary Media",
+      "date": "2026-12-16T08:30:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "What Iceland’s embrace of geothermal energy can teach the US",
+      "link": "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
+      "source": "Canary Media",
+      "date": "2026-12-16T08:30:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Toyota Learns The Autonomous Driving Buzzwords, But Is It Actually Competing?",
+      "link": "https://cleantechnica.com/2026/12/15/toyota-learns-the-autonomous-driving-buzzwords-but-is-it-actually-competing/",
+      "source": "CleanTechnica",
+      "date": "2026-12-16T04:57:41Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "An Addendum on Rivian Autonomy vs. Tesla Autonomy",
+      "link": "https://cleantechnica.com/2026/12/15/an-addendum-on-rivian-autonomy-vs-tesla-autonomy/",
+      "source": "CleanTechnica",
+      "date": "2026-12-16T04:53:12Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "What is the Weakest Link? Fuel or Sprockets?",
+      "link": "https://cleantechnica.com/2026/12/15/what-is-the-weakest-link-fuel-or-sprockets/",
+      "source": "CleanTechnica",
+      "date": "2026-12-16T04:50:29Z",
+      "tag": "Transport"
+    },
     {
       "title": "Are Tesla & Rivian Competing for the Same Pie or Growing the Pie Party?",
       "link": "https://cleantechnica.com/2026/12/15/are-tesla-rivian-competing-for-the-same-pie-or-growing-the-pie-party/",
@@ -84,6 +287,13 @@
       "link": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
       "source": "Electrek",
       "date": "2026-12-15T19:00:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Cadillac’s EV Renaissance",
+      "link": "https://heatmap.news/electric-vehicles/cadillac-optiq",
+      "source": "Heatmap",
+      "date": "2026-12-15T17:50:02Z",
       "tag": "Transport"
     },
     {
@@ -210,216 +420,6 @@
       "link": "https://heatmap.news/podcast/transcript-load-bearing-maria-pope",
       "source": "Heatmap",
       "date": "2026-12-15T11:50:03Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "The Grid Revolution Is Here",
-      "link": "https://heatmap.news/podcast/load-bearing-maria-pope-pge",
-      "source": "Heatmap",
-      "date": "2026-12-15T11:15:03Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
-      "link": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-      "source": "TechCrunch Climate",
-      "date": "2026-12-15T11:00:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Why This Is a Make or Break Week for Anti-Wildfire Policy",
-      "link": "https://heatmap.news/podcast/shift-key-166-fix-our-forests-act",
-      "source": "Heatmap",
-      "date": "2026-12-15T10:10:02Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Transcript: Why This Is a Make or Break Week for Wildfires",
-      "link": "https://heatmap.news/podcast/shift-key-166-fix-our-forests-act-transcript",
-      "source": "Heatmap",
-      "date": "2026-12-15T10:00:05Z",
-      "tag": "Other"
-    },
-    {
-      "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
-      "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
-      "source": "Inside Climate News",
-      "date": "2026-12-15T10:00:00Z",
-      "tag": "Food & Ag"
-    },
-    {
-      "title": "How Trump’s science cuts rippled across the Great Lakes",
-      "link": "https://grist.org/science/trump-science-cuts-great-lakes/",
-      "source": "Grist",
-      "date": "2026-12-15T09:45:00Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Nation’s only commercial uranium enricher bets big on nuclear comeback",
-      "link": "https://www.canarymedia.com/articles/nuclear/only-us-uranium-enrichment-eyes-expansion",
-      "source": "Canary Media",
-      "date": "2026-12-15T08:30:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Is Rivian Approaching Autonomy Better Than Tesla Is?",
-      "link": "https://cleantechnica.com/2026/12/14/is-rivian-approaching-autonomy-better-than-tesla-is/",
-      "source": "CleanTechnica",
-      "date": "2026-12-15T04:35:57Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "The EU Can Meet Its First Aviation Targets on Sustainable Synthetic Fuels, New Global Analysis Suggests",
-      "link": "https://cleantechnica.com/2026/12/14/the-eu-can-meet-its-first-aviation-targets-on-sustainable-synthetic-fuels-new-global-analysis-suggests/",
-      "source": "CleanTechnica",
-      "date": "2026-12-15T03:47:05Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "7 Solar Facts Every New Policymaker Needs to Know",
-      "link": "https://cleantechnica.com/2026/12/14/7-solar-facts-every-new-policymaker-needs-to-know/",
-      "source": "CleanTechnica",
-      "date": "2026-12-15T02:14:04Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Groups Vie to Save Rare Oregon Plant ‘In Desperate Need of Protection’",
-      "link": "https://insideclimatenews.org/news/14122026/oregon-greenmans-biscuitroot-endangered-species-petition/",
-      "source": "Inside Climate News",
-      "date": "2026-12-15T02:06:11Z",
-      "tag": "Other"
-    },
-    {
-      "title": "Don’t Ban Chinese Electric Cars Like This",
-      "link": "https://heatmap.news/daily/dont-ban-chinese-electric-cars-like-this",
-      "source": "Heatmap",
-      "date": "2026-12-15T01:53:24Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "The World’s Craziest EV Is Back, And It’s More EV Than Ever",
-      "link": "https://cleantechnica.com/2026/12/14/evs-electric-float-rose-parade-football-california/",
-      "source": "CleanTechnica",
-      "date": "2026-12-15T01:38:51Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "San Pedro Bay Ports pony up $31 million to put more electric trucks to work",
-      "link": "https://electrek.co/2026/12/14/san-pedro-bay-ports-pony-up-31-million-to-put-more-electric-trucks-to-work/",
-      "source": "Electrek",
-      "date": "2026-12-15T01:38:13Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "The Decline of the ICE Industry: Is the Tipping Point Closer Than We Think?",
-      "link": "https://cleantechnica.com/2026/12/14/the-decline-of-the-ice-industry-is-the-tipping-point-closer-than-we-think/",
-      "source": "CleanTechnica",
-      "date": "2026-12-15T01:15:54Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "EU–UK TCA Rules of Origin: Europe Cannot Build a Battery Industry While Weakening the Rules Designed to Support It",
-      "link": "https://cleantechnica.com/2026/12/14/eu-uk-tca-rules-of-origin-europe-cannot-build-a-battery-industry-while-weakening-the-rules-designed-to-support-it/",
-      "source": "CleanTechnica",
-      "date": "2026-12-15T00:40:15Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross",
-      "link": "https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/",
-      "source": "Electrek",
-      "date": "2026-12-15T00:35:44Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "As EV sales, oil costs and wildfires spike, UK gov’t considers.. fewer EVs? (update)",
-      "link": "https://electrek.co/2026/12/14/ev-sales-oil-costs-and-temperatures-are-spiking-so-uk-govt-pushes-more-gas/",
-      "source": "Electrek",
-      "date": "2026-12-15T00:35:00Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Lambretta’s just-launched electric scooter may be the best-looking e-moped yet",
-      "link": "https://electrek.co/2026/12/14/lambrettas-just-launched-electric-scooter-may-be-the-best-looking-e-moped-yet/",
-      "source": "Electrek",
-      "date": "2026-12-15T00:19:09Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "BYD’s 5-minute EV chargers are coming to the UK",
-      "link": "https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/",
-      "source": "Electrek",
-      "date": "2026-12-15T00:00:56Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "The Global e-SAF Outlook",
-      "link": "https://cleantechnica.com/2026/12/14/the-global-e-saf-outlook/",
-      "source": "CleanTechnica",
-      "date": "2026-12-14T23:52:51Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Sierra Club Sounds Alarm on Congressional Passage of Supersonic Aviation Bill, Citing Climate & Health Risks",
-      "link": "https://cleantechnica.com/2026/12/14/sierra-club-sounds-alarm-on-congressional-passage-of-supersonic-aviation-bill-citing-climate-health-risks/",
-      "source": "CleanTechnica",
-      "date": "2026-12-14T23:29:25Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "New York’s largest offshore wind farm is now online",
-      "link": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online/",
-      "source": "Electrek",
-      "date": "2026-12-14T22:39:27Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "El costo tóxico de quemar residuos plásticos",
-      "link": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/",
-      "source": "Inside Climate News",
-      "date": "2026-12-14T22:23:02Z",
-      "tag": "Other"
-    },
-    {
-      "title": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
-      "link": "https://electrek.co/2026/12/14/kias-first-hydrogen-powered-ev-carnival-images/",
-      "source": "Electrek",
-      "date": "2026-12-14T22:08:07Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "California homes and businesses face tax hike for solar and batteries",
-      "link": "https://www.canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries",
-      "source": "Canary Media",
-      "date": "2026-12-14T21:30:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "The next Lexus LFA may not be 100% electric after all",
-      "link": "https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/",
-      "source": "Electrek",
-      "date": "2026-12-14T20:36:39Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Why Climate Models Underestimate the Risk of Extreme Weather",
-      "link": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-      "source": "Inside Climate News",
-      "date": "2026-12-14T20:09:53Z",
-      "tag": "Water"
-    },
-    {
-      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-      "source": "TechCrunch Climate",
-      "date": "2026-12-14T19:13:47Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Monarc e-bike lows $679 off, EcoFlow power station flash sale $1,183 off, Baseus 3K solar tracking cam $70 off, more",
-      "link": "https://electrek.co/2026/12/14/monarc-e-bikes-holidays-ecoflow-flash-sale-power-station-baseus-3k-solar-tracking-cam-more/",
-      "source": "Electrek",
-      "date": "2026-12-14T19:00:00Z",
       "tag": "Energy"
     }
   ]
