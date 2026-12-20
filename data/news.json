@@ -1,9 +1,100 @@
 {
-  "updated": "2026-12-19T17:43:22Z",
+  "updated": "2026-12-20T17:50:57Z",
   "failed_feeds": [],
   "items": [
     {
-      "title": "Gary Gensler On The Possibilty Of An AI Boom And Bust Cycle",
+      "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
+      "link": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
+      "source": "CleanTechnica",
+      "date": "2026-12-20T14:56:05Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%.",
+      "link": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
+      "source": "CleanTechnica",
+      "date": "2026-12-20T14:31:51Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
+      "link": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
+      "source": "Electrek",
+      "date": "2026-12-20T14:04:23Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Could wind and solar reinvigorate this rural Indiana county?",
+      "link": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county/",
+      "source": "Grist",
+      "date": "2026-12-20T14:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
+      "link": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
+      "source": "Electrek",
+      "date": "2026-12-20T12:59:06Z",
+      "tag": "Materials"
+    },
+    {
+      "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
+      "link": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
+      "source": "Inside Climate News",
+      "date": "2026-12-20T10:00:00Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+      "link": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+      "source": "Inside Climate News",
+      "date": "2026-12-20T09:55:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+      "link": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
+      "source": "Electrek",
+      "date": "2026-12-20T04:52:19Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+      "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+      "source": "Electrek",
+      "date": "2026-12-20T03:47:11Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
+      "link": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
+      "source": "CleanTechnica",
+      "date": "2026-12-20T03:41:16Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras",
+      "link": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/",
+      "source": "CleanTechnica",
+      "date": "2026-12-20T02:41:20Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "AI Über Alles (Conquers All)",
+      "link": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/",
+      "source": "CleanTechnica",
+      "date": "2026-12-20T01:22:56Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+      "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
+      "source": "Electrek",
+      "date": "2026-12-19T18:28:08Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle",
       "link": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/",
       "source": "CleanTechnica",
       "date": "2026-12-19T17:33:09Z",
@@ -330,97 +421,6 @@
       "source": "MIT Technology Review",
       "date": "2026-12-18T10:00:00Z",
       "tag": "Other"
-    },
-    {
-      "title": "Gas plants planned for US data centers could rival Canada’s emissions",
-      "link": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/",
-      "source": "Grist",
-      "date": "2026-12-18T09:45:00Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
-      "link": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
-      "source": "Canary Media",
-      "date": "2026-12-18T08:30:00Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
-      "link": "https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
-      "source": "Canary Media",
-      "date": "2026-12-18T08:30:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
-      "link": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
-      "source": "Carbon Brief",
-      "date": "2026-12-18T07:00:00Z",
-      "tag": "Carbon Removal"
-    },
-    {
-      "title": "New Software: ’Tis the Season",
-      "link": "https://cleantechnica.com/2026/12/17/new-software-tis-the-season/",
-      "source": "CleanTechnica",
-      "date": "2026-12-18T04:08:29Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress",
-      "link": "https://cleantechnica.com/2026/12/17/tesla-cybercab-crashes-elon-musk-congress-investigates/",
-      "source": "CleanTechnica",
-      "date": "2026-12-18T03:50:40Z",
-      "tag": "Policy"
-    },
-    {
-      "title": "Rivian Point to Point: Your Questions, Answered",
-      "link": "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-questions-answered/",
-      "source": "CleanTechnica",
-      "date": "2026-12-18T02:24:05Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Rivian Releases R2 Premium for $52,000",
-      "link": "https://cleantechnica.com/2026/12/17/rivian-releases-r2-premium-for-52000/",
-      "source": "CleanTechnica",
-      "date": "2026-12-18T00:59:26Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-      "link": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-      "source": "CleanTechnica",
-      "date": "2026-12-18T00:07:20Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Colorado is offering up to $7,500 off a new EV – but there’s a catch",
-      "link": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
-      "source": "Electrek",
-      "date": "2026-12-17T23:36:18Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
-      "link": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
-      "source": "Inside Climate News",
-      "date": "2026-12-17T23:36:04Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Energy Department Issues Emergency Order Lets TVA’s Cumberland Coal Plant Skip Permits",
-      "link": "https://cleantechnica.com/2026/12/17/energy-department-issues-emergency-order-lets-tvas-cumberland-coal-plant-skip-permits/",
-      "source": "CleanTechnica",
-      "date": "2026-12-17T23:35:31Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "UDEQ Remands IPP Approval Order that Would Have Allowed Increased Pollution",
-      "link": "https://cleantechnica.com/2026/12/17/udeq-remands-ipp-approval-order-that-would-have-allowed-increased-pollution/",
-      "source": "CleanTechnica",
-      "date": "2026-12-17T23:15:23Z",
-      "tag": "Energy"
     }
   ]
 }
