@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-24T19:35:34Z",
+  "updated": "2026-12-25T19:22:33Z",
   "failed_feeds": [],
   "items": [
+    {
+      "title": "An electric bus for dogs is turning heads in Savannah, Georgia",
+      "link": "https://yaleclimateconnections.org/2026/12/an-electric-bus-for-dogs-is-turning-heads-in-savannah-georgia/",
+      "source": "Yale Climate Connections",
+      "date": "2026-12-25T11:59:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Rare Earths Versus Reindeer",
+      "link": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+      "source": "Inside Climate News",
+      "date": "2026-12-25T10:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-25T10:00:00Z",
+      "tag": "Other"
+    },
+    {
+      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+      "link": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
+      "source": "CleanTechnica",
+      "date": "2026-12-25T04:34:09Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
+      "link": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
+      "source": "CleanTechnica",
+      "date": "2026-12-25T01:08:23Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+      "link": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
+      "source": "Electrek",
+      "date": "2026-12-24T23:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "One of the US’s largest solar farms just added 2 million panels",
+      "link": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+      "source": "Electrek",
+      "date": "2026-12-24T22:31:06Z",
+      "tag": "Energy"
+    },
     {
       "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
       "link": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
@@ -372,55 +421,6 @@
       "source": "CleanTechnica",
       "date": "2026-12-23T04:57:42Z",
       "tag": "Transport"
-    },
-    {
-      "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
-      "link": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/",
-      "source": "CleanTechnica",
-      "date": "2026-12-23T02:38:51Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
-      "link": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
-      "source": "CleanTechnica",
-      "date": "2026-12-23T01:56:39Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "US clean energy investment plans blew past 2025’s total in just 9 months",
-      "link": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
-      "source": "Electrek",
-      "date": "2026-12-23T00:33:46Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did",
-      "link": "https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing/",
-      "source": "CleanTechnica",
-      "date": "2026-12-22T23:56:57Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "PJM Energy Auction Caps at Record High Energy Prices",
-      "link": "https://cleantechnica.com/2026/12/22/pjm-energy-auction-caps-at-record-high-energy-prices/",
-      "source": "CleanTechnica",
-      "date": "2026-12-22T22:43:59Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "GM starts bringing its new AI assistant to Cadillac Lyriq drivers",
-      "link": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/",
-      "source": "Electrek",
-      "date": "2026-12-22T22:17:19Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
-      "link": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
-      "source": "Electrek",
-      "date": "2026-12-22T21:02:47Z",
-      "tag": "Other"
     }
   ]
 }
