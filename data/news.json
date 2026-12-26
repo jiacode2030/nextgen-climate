@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-25T19:22:33Z",
+  "updated": "2026-12-26T18:13:21Z",
   "failed_feeds": [],
   "items": [
+    {
+      "title": "Super El Niño Could End “Climate Hushing” In The US",
+      "link": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/",
+      "source": "CleanTechnica",
+      "date": "2026-12-26T17:32:28Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "The world’s largest offshore wind farm just generated its first power",
+      "link": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+      "source": "Electrek",
+      "date": "2026-12-26T15:00:00Z",
+      "tag": "Energy"
+    },
+    {
+      "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
+      "link": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/",
+      "source": "Inside Climate News",
+      "date": "2026-12-26T10:00:00Z",
+      "tag": "Buildings"
+    },
+    {
+      "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
+      "link": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
+      "source": "Inside Climate News",
+      "date": "2026-12-26T09:55:00Z",
+      "tag": "Policy"
+    },
+    {
+      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
+      "link": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
+      "source": "CleanTechnica",
+      "date": "2026-12-26T03:46:00Z",
+      "tag": "Transport"
+    },
+    {
+      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+      "link": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+      "source": "CleanTechnica",
+      "date": "2026-12-26T02:13:17Z",
+      "tag": "Energy"
+    },
     {
       "title": "An electric bus for dogs is turning heads in Savannah, Georgia",
       "link": "https://yaleclimateconnections.org/2026/12/an-electric-bus-for-dogs-is-turning-heads-in-savannah-georgia/",
@@ -379,48 +421,6 @@
       "source": "Grist",
       "date": "2026-12-23T09:30:00Z",
       "tag": "Policy"
-    },
-    {
-      "title": "How this monster El Niño is scrambling the animal kingdom",
-      "link": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
-      "source": "Grist",
-      "date": "2026-12-23T09:15:00Z",
-      "tag": "Water"
-    },
-    {
-      "title": "How climate change is helping trees fight climate change",
-      "link": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
-      "source": "Grist",
-      "date": "2026-12-23T09:00:00Z",
-      "tag": "Other"
-    },
-    {
-      "title": "Five North Carolina towns get federal grant for clean energy microgrids",
-      "link": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
-      "source": "Canary Media",
-      "date": "2026-12-23T08:30:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "What to read, watch, and play this holiday if you’re into clean energy",
-      "link": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
-      "source": "Canary Media",
-      "date": "2026-12-23T08:30:00Z",
-      "tag": "Energy"
-    },
-    {
-      "title": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
-      "link": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
-      "source": "CleanTechnica",
-      "date": "2026-12-23T08:15:40Z",
-      "tag": "Transport"
-    },
-    {
-      "title": "From 5 Cities to 15: How Waymo Scaled in 2026",
-      "link": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/",
-      "source": "CleanTechnica",
-      "date": "2026-12-23T04:57:42Z",
-      "tag": "Transport"
     }
   ]
 }
